@@ -17,16 +17,16 @@ const Services = () => {
           Our Services
         </h1>
         <h2 className="text-3xl md:text-5xl mt-4 font-bold ">
-          Crafting your digital story with passion
+          Crafting your digital <br/> story with passion
         </h2>
         <div className="grid mt-16 grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 items-center">
           <ServicesCard image="/images/s1.png" icon="/images/sicon1.png" />
 
-          <ServicesCard image="/images/s1.png" icon="/images/sicon1.png" />
+          <ServicesCard image="/images/s2.png" icon="/images/sicon2.png" />
 
-          <ServicesCard image="/images/s1.png" icon="/images/sicon1.png" />
+          <ServicesCard image="/images/s3.png" icon="/images/sicon3.png" />
 
-          <ServicesCard image="/images/s1.png" icon="/images/sicon1.png" />
+          <ServicesCard image="/images/s4.png" icon="/images/sicon4.png" />
         </div>
       </div>
     </div>
