@@ -1,5 +1,7 @@
+import Blog from "../Blog/Blog";
 import About from "./About/About";
 import Hero from "./Hero/Hero";
+import Project from "./Project/Project";
 import Services from "./Services/Services";
 import WorkProcess from "./WorkProcess/WorkProcess";
 
@@ -10,6 +12,8 @@ const Home = () => {
       <About />
       <Services />
       <WorkProcess />
+      <Project />
+      <Blog />
     </main>
   );
 };
