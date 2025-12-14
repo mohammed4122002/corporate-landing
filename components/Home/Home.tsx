@@ -5,6 +5,7 @@ import Project from "./Project/Project";
 import Services from "./Services/Services";
 import WorkProcess from "./WorkProcess/WorkProcess";
 import Contact from "./Contact/Contact";
+import Footer from "./Footer/Footer";
 
 const Home = () => {
   return (
@@ -15,7 +16,8 @@ const Home = () => {
       <WorkProcess />
       <Project />
       <Blog />
-      <Contact/>
+      <Contact />
+      <Footer />
     </main>
   );
 };
